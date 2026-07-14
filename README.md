@@ -1,5 +1,5 @@
-# WET ORACLE — First Pond Store
+# WET ORACLE — First Pond
 
-Production storefront source for the WET ORACLE First Pond frog-sticker collection.
+Public storefront preview for the ten hand-drawn frog relics and the complete collector set.
 
-This repository is being initialized for deployment. The complete storefront, catalog assets, checkout server, Render blueprint, Dockerfile, and launch documentation are committed here.
+The preview cart and simulated checkout are live. Real payment collection remains intentionally disabled until the merchant completes identity, banking, tax, shipping, and payment-provider verification.
