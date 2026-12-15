@@ -2,6 +2,8 @@
 
 A static storefront preview for ten hand-drawn frog relics. Each relic is $6, and the complete collector set is $42. Visitors can build a cart and complete a simulated order. The preview does not collect payments or send launch emails.
 
+![Ten First Pond frog relics arranged in two rows](sprite.webp)
+
 ## Open the collection
 
 From a clone, run the following command and open [the local storefront](http://127.0.0.1:8000/).
@@ -9,6 +11,8 @@ From a clone, run the following command and open [the local storefront](http://1
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
+
+For a quick walkthrough, add one $6 relic, close the cart, then add the $42 collector set. The cart should show $48. Refresh the page to check persistence, then complete the preview order. The cart count returns to zero. [Browser test](tests/preview.py)
 
 The preview loads the artwork and cart code from the same checkout. Most browsers save the cart between visits. When browser storage is blocked or full, the cart still works for the current page visit.
 
